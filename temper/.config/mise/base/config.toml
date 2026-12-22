@@ -39,6 +39,7 @@ lnav = "latest"
 neovim = "latest"
 opencode = "latest"
 ouch = "latest"
+pandoc = "latest"
 pitchfork = "latest"
 posting = { version = "latest", prerelease = true }
 procs = "latest"
